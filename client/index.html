@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Link Shortener</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Using Inter font for a clean, modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">✨ AI Shortener</div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="#" onclick="openModal('contact'); return false;">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Shorten Your Links with AI Precision</h1>
+            <p class="subtitle">Paste your long URL below to generate a short, trackable link instantly.</p>
+        </section>
+
+        <section class="shortener-box">
+            <div class="input-group">
+                <input type="url" id="longUrlInput" placeholder="Paste your long URL here (e.g., https://example.com/very/long/path)" required>
+                <button id="shortenBtn" class="primary-btn">Shorten URL</button>
+            </div>
+            <div id="errorMessage" class="error-message hidden">Please enter a valid URL.</div>
+        </section>
+
+        <section id="resultSection" class="result-box hidden">
+            <div class="success-message">
+                <span class="icon">🎉</span> Link shortened successfully!
+            </div>
+            <div class="short-link-container">
+                <a href="#" id="shortLinkDisplay" target="_blank" class="short-link"></a>
+                <button id="copyBtn" class="secondary-btn">Copy</button>
+            </div>
+            <div class="stats">
+                <span>Clicks: <strong id="clickCount">0</strong></span>
+            </div>
+        </section>
+
+        <section class="recent-links">
+            <h3>Your Recent Links</h3>
+            <div id="recentLinksList" class="links-list">
+                <!-- Links will be populated here by JS -->
+                <p class="empty-state">No links generated yet.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About</h4>
+                <p>Fast, reliable URL shortening with built-in analytics and UPI payment support.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="#" onclick="openModal('contact'); return false;">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#" onclick="openModal('terms'); return false;">Terms & Conditions</a></li>
+                    <li><a href="#" onclick="openModal('privacy'); return false;">Privacy Policy</a></li>
+                    <li><a href="#" onclick="openModal('cookie'); return false;">Cookie Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#" onclick="openModal('contact'); return false;">Email Support</a></li>
+                    <li><a href="#" onclick="openModal('faq'); return false;">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AI Shortener. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

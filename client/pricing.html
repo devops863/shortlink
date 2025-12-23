@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - AI Link Shortener</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">✨ AI Shortener</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="pricing.html" class="active">Pricing</a>
+            <a href="#" onclick="openModal('contact'); return false;">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Quick Signup — $2 Lifetime</h1>
+            <p class="subtitle">Get unlimited access to advanced analytics and custom aliases with a simple one-time payment.</p>
+        </section>
+
+        <div class="pricing-grid">
+            <div class="pricing-card featured">
+                <div class="card-header">
+                    <h2>Lifetime Pro</h2>
+                    <div class="price">$2 <span class="period">/ once</span></div>
+                </div>
+                <div class="card-features">
+                    <ul>
+                        <li>✅ Unlimited Short Links</li>
+                        <li>✅ Lifetime Access</li>
+                        <li>✅ Detailed Analytics</li>
+                        <li>✅ No Monthly Fees</li>
+                        <li>✅ Priority Support</li>
+                    </ul>
+                </div>
+                <div class="card-actions">
+                    <button class="primary-btn full-width" onclick="alert('Redirecting to payment gateway...')">Buy Now — $2 Only (Lifetime)</button>
+                    <button class="secondary-btn full-width" onclick="alert('Opening signup form...')">Quick Signup</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About</h4>
+                <p>Fast, reliable URL shortening with built-in analytics and UPI payment support.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="#" onclick="openModal('contact'); return false;">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#" onclick="openModal('terms'); return false;">Terms & Conditions</a></li>
+                    <li><a href="#" onclick="openModal('privacy'); return false;">Privacy Policy</a></li>
+                    <li><a href="#" onclick="openModal('cookie'); return false;">Cookie Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#" onclick="openModal('contact'); return false;">Email Support</a></li>
+                    <li><a href="#" onclick="openModal('faq'); return false;">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AI Shortener. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
